@@ -12,17 +12,17 @@ thats about it for the server!
 ## Windows Client ##
 
 ### Realms-Patch ###
-hit WINDOWS LOGO (on keyboard) + R and type in %appdata%/.minecraft/libraries/com/mojang/realms/
-in the server files look for an folder called RealmsPatch and look for a file called realms-(Version).jar and realms-(Version).jar.sha.
-look for a folder thats the same as the (version) part of the .jar and the .jar.sha.
-in that folder you place the .jar and .jar.sha .
-this will force minecraft realms to use a http connection instead of an https connection thats protected.
+hit WINDOWS LOGO (on keyboard) + R and type in %appdata%/.minecraft/libraries/com/mojang/realms/<br>
+in the server files look for an folder called RealmsPatch and look for a file called realms-(Version).jar and <br>realms-(Version).jar.sha.
+look for a folder thats the same as the (version) part of the .jar and the .jar.sha.<br>
+in that folder you place the .jar and .jar.sha .<br>
+this will force minecraft realms to use a http connection instead of an https connection thats protected.<br>
 ### Hosts file ###
-on windows use WINDOWS LOGO (on keyboard) + R
-and type in: C:\Windows\System32\drivers\etc
-edit the file called "HOSTS" with a program like [notepad ++](https://notepad-plus-plus.org/) or similar.
+on windows use WINDOWS LOGO (on keyboard) + R<br>
+and type in: C:\Windows\System32\drivers\etc<br>
+edit the file called "HOSTS" with a program like [notepad ++](https://notepad-plus-plus.org/) or similar.<br>
 and type in on the last line:
 <br>
     127.0.0.1	mcoapi.minecraft.net   
-<br> open minecraft and select realms, it should display the server "PotatoCraft" 
+<br> open minecraft and select realms, it should display the server "PotatoCraft" <br>
 > note: you need to do both steps for it to work! 
